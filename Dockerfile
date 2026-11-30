@@ -1,4 +1,4 @@
-FROM alpine:3.23.5
+FROM alpine:3.24.4
 LABEL MAINTAINER "Laurence Millward"
 LABEL AUTHOR "jeroenslot"
 
